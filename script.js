@@ -35,20 +35,18 @@ const EN = {
   'kick.contacto': 'contact',
   'h2.proyectos': 'Selected <em>projects</em>',
   'lede.proyectos': '<em>"Every project is born from a human need. I don\'t just deliver code, I build systems that sustain identities and values."</em>',
-  'moaba.bar': 'moaba — coming soon',
-  'moaba.badge': 'in production',
   'moaba.sub': 'A window to African cinema',
-  'moaba.human': '<em>An exciting project of deep cultural value, born to bring African cinema — with special attention to <strong>Black cinema</strong> — closer to new audiences. A platform conceived to share the creativity of our stories and open a window to the continent\'s audiovisual talent.</em>',
-  'moaba.desc': 'As part of the team, I collaborate on building the digital ecosystem that will bring the platform to life, developing a modern, accessible experience ready to connect African cinema with viewers anywhere in the world.',
-  'moaba.chips': '<li>Streaming</li><li>African Cinema</li><li>Culture</li><li>Digital Product</li>',
+  'moaba.human': '<em>A streaming platform of deep cultural value that brings African cinema — with special attention to <strong>Black cinema</strong> — to new audiences and opens a window to the continent\'s audiovisual talent.</em>',
+  'moaba.desc': 'As a developer on the team, I build the live platform: video catalogue and playback, user accounts, payment integration and a website in Spanish, English and French.',
+  'moaba.chips': '<li>Nuxt</li><li>Firebase</li><li>Stripe</li><li>Bunny</li><li>Vercel</li>',
   'afrolab.sub': 'Music &amp; Networking Lab',
   'afrolab.human': '<em>A project born in Barcelona in 2021 to connect artists of African descent and creators influenced by <strong>Afrobeats, Hip Hop, Rap</strong> and other urban music. Afrolab Basement brings together musicians, DJs, producers and music lovers in a space where talent, collaboration and community take centre stage.</em>',
   'afrolab.desc': 'As the creator and Product Owner of the project, I lead the experience design, the organisation of initiatives and the development of the digital platform that powers the community, combining creativity, technology and strategic vision to give visibility to new talent and create opportunities for connection.',
   'afrolab.chips': '<li>Community</li><li>Music</li><li>Networking</li><li>Product Builder</li>',
-  'aliada.sub': 'Lead Generation Engineering &amp; Strategy',
-  'aliada.human': '<em>A startup validated in the <strong>Ruta Emprendimiento</strong> programme of <strong>Phimister School</strong> (Barcelona Chamber of Commerce).</em>',
-  'aliada.desc': 'Technical development of a sales infrastructure for women entrepreneurs. It includes high-conversion forms and an automated switchboard with up to 20 simultaneous lines, so that no small business loses clients.',
-  'aliada.chips': '<li>Entrepreneurship</li><li>AI</li><li>Next.js</li><li>n8n</li>',
+  'ibomo.sub': 'Directory for the African diaspora and allies',
+  'ibomo.human': '<em>IBOMO comes from <strong>Kombe</strong>, a language of Equatorial Guinea, and means “to grow rich”. A directory and meeting place for Afro-descendant and ally professionals and businesses in Spain: finding, hiring and recommending one another.</em>',
+  'ibomo.desc': 'I develop the platform end to end: invitation-only access, profiles reviewed before publication, a directory of professionals and services, and messaging. Now launching with its founding members.',
+  'ibomo.chips': '<li>React</li><li>Express</li><li>PostgreSQL</li><li>Docker</li>',
   'eseyasa.human': '<em>One of the first booking agencies in Spain managed entirely by people of African descent.</em>',
   'eseyasa.desc': 'Professionalising talent through digital assets. We combine traditional management with technical optimisation (SEO and automation) so that the African heartbeat travels to global stages.',
   'eseyasa.chips': '<li>Booking</li><li>Management</li><li>Inclusion</li>',
@@ -62,9 +60,11 @@ const EN = {
   'lede.tray': 'Years tuning the instrument, from the web to data.',
   't26.commit': '<span class="hash">a3f9c2e</span> feat(data): official level 3',
   't26.h3': 'IFCD0112 Certificate: Object-Oriented Programming and Databases',
-  't24.commit': '<span class="hash">f47a1c9</span> feat(content): digital creation',
-  't24.h3': 'Digital Content Creation',
-  't24.org': 'Phimister School · Barcelona Chamber of Commerce',
+  't26.org': 'Fundación Conecta+ · 710h, including an 80h work placement',
+  't26.repo': 'See the Django project on GitHub ↗',
+  't26b.commit': '<span class="hash">f47a1c9</span> feat(business): business plan',
+  't26b.h3': 'España Emprende · 360 Business Plan',
+  't26b.org': 'Phimister School · Barcelona Chamber of Commerce · 90h',
   't23.commit': '<span class="hash">7b1d04f</span> feat(fullstack): intensive bootcamp',
   't23.h3': 'Full Stack Web Developer Bootcamp',
   't22.commit': '<span class="hash">c58e91a</span> feat(growth): marketing + AI',
@@ -107,8 +107,8 @@ const setLang = (lang) => {
   });
   document.documentElement.lang = lang;
   document.title = lang === 'en'
-    ? 'Margarita Naluanga — Full Stack Developer & Product Builder'
-    : 'Margarita Naluanga — Desarrolladora Full Stack & Product Builder';
+    ? 'Margarita Naluanga — Junior Full Stack Web Developer in Barcelona'
+    : 'Margarita Naluanga — Desarrolladora Web Full Stack Junior en Barcelona';
   langBtn.querySelectorAll('.lt-op').forEach((s) => {
     s.classList.toggle('on', s.dataset.l === lang);
   });

@@ -48,9 +48,9 @@ Mi portfolio personal, **hecho a mano con HTML5, CSS3 y JavaScript vanilla** —
 ## Proyectos que vas a encontrar
 
 ```text
-01 · Moaba Cinema TV      → el cine africano, a un clic de cualquier pantalla   [en producción]
+01 · Moaba Cinema TV      → streaming de cine africano · moabacinematv.com
 02 · Afrolab Basement     → afrolabbasement.com      · música & networking desde 2021
-03 · Aliada.cloud         → aliada.cloud             · automatización para emprendedoras
+03 · IBOMO                → ibomo.aliada.cloud       · directorio de la diáspora africana y aliados
 04 · Eseyasa Productions  → eseyasaproductions.com   · afro talent booking
 05 · Dadamemphis          → dadamemphis.com          · wordpress advanced para artistas
 ```
@@ -69,8 +69,8 @@ workflow/            git · github · scrum · docker · vercel · hostinger
 ```text
 git log --aprendizaje
 
-a3f9c2e 2026  feat(datos): nivel 3 oficial          Fundació Splai · 710h
-f47a1c9 2024  feat(contenido): creación digital     Phimister School · Cámara de Comercio BCN
+a3f9c2e 2026  feat(datos): nivel 3 oficial          Fundación Conecta+ · 710h
+f47a1c9 2026  feat(negocio): plan de negocio        Phimister School · Cámara de Comercio BCN · 90h
 7b1d04f 2023  feat(fullstack): bootcamp intensivo   Factoría F5 / Fem Coders · 850h
 c58e91a 2022  feat(growth): marketing + IA          MKT Hackers · 850h
 e04b7d3 2021  feat(web): primera línea de código    Centro Coliseum · 560h
