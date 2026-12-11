@@ -64,7 +64,7 @@ const EN = {
   't26.repo': 'See the Django project on GitHub ↗',
   't26b.commit': '<span class="hash">f47a1c9</span> feat(business): business plan',
   't26b.h3': 'España Emprende · 360 Business Plan',
-  't26b.org': 'Phimister School · Barcelona Chamber of Commerce · 90h',
+  't26b.org': 'Phimister School · backed by the Barcelona Chamber of Commerce · 90h',
   't23.commit': '<span class="hash">7b1d04f</span> feat(fullstack): intensive bootcamp',
   't23.h3': 'Full Stack Web Developer Bootcamp',
   't22.commit': '<span class="hash">c58e91a</span> feat(growth): marketing + AI',

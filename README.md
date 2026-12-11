@@ -70,7 +70,7 @@ workflow/            git · github · scrum · docker · vercel · hostinger
 git log --aprendizaje
 
 a3f9c2e 2026  feat(datos): nivel 3 oficial          Fundación Conecta+ · 710h
-f47a1c9 2026  feat(negocio): plan de negocio        Phimister School · Cámara de Comercio BCN · 90h
+f47a1c9 2026  feat(negocio): plan de negocio        Phimister School · impulsado por Cámara de Comercio BCN · 90h
 7b1d04f 2023  feat(fullstack): bootcamp intensivo   Factoría F5 / Fem Coders · 850h
 c58e91a 2022  feat(growth): marketing + IA          MKT Hackers · 850h
 e04b7d3 2021  feat(web): primera línea de código    Centro Coliseum · 560h
