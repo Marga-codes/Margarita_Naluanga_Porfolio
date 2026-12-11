@@ -45,7 +45,7 @@ const EN = {
   'afrolab.desc': 'As the creator and Product Owner of the project, I lead the experience design, the organisation of initiatives and the development of the digital platform that powers the community, combining creativity, technology and strategic vision to give visibility to new talent and create opportunities for connection.',
   'afrolab.chips': '<li>Community</li><li>Music</li><li>Networking</li><li>Product Builder</li>',
   'ibomo.sub': 'Directory for the African diaspora and allies',
-  'ibomo.human': '<em>Directory of Afro-descendant and ally professionals and businesses in Spain.</em>',
+  'ibomo.human': '<em>Networking-focused directory of professionals and businesses.</em>',
   'ibomo.desc': 'I develop the platform end to end: invitation-only access, profiles reviewed before publication, a directory of professionals and services, and messaging. Now launching with its founding members.',
   'ibomo.chips': '<li>React</li><li>Express</li><li>PostgreSQL</li><li>Docker</li>',
   'tk.sub': 'Custom-built artist website',
