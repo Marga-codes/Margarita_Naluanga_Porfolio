@@ -59,8 +59,8 @@ Mi portfolio personal, **hecho a mano con HTML5, CSS3 y JavaScript vanilla** —
 
 ```text
 frontend/            react · next.js · nuxt.js · javascript es6+ · html5 · css3
-backend-y-datos/     php (laravel) · python (django) · sql server · mysql
-automatización-e-ia/ n8n · integración de apis · ia generativa · prompt engineering
+backend-y-datos/     php · python (django) · sql server · mysql
+automatización-e-ia/ n8n · integración de apis · ia generativa · prompt engineering · desarrollo asistido por ia
 workflow/            git · github · scrum · docker · vercel · hostinger
 ```
 
