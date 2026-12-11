@@ -1,0 +1,12 @@
+# Margarita Naluanga
+
+> Desarrolladora Web Full Stack Junior y cantante en Barcelona. React, Next.js, Nuxt, automatización con n8n e IA.
+
+## Páginas
+- [Portfolio](https://margaritanaluanga.aliada.cloud/): proyectos, sobre mí, trayectoria y stack
+- [CV](https://margaritanaluanga.aliada.cloud/cv.html): currículum de una página (inglés con ?lang=en)
+- [Contacto](https://margaritanaluanga.aliada.cloud/#contacto)
+
+## Proyectos
+- [Moaba Cinema TV](https://www.moabacinematv.com): streaming de cine africano; desarrolladora del equipo
+- [IBOMO](https://ibomo.aliada.cloud): directorio de profesionales afrodescendientes y aliados en España
