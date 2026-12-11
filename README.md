@@ -29,7 +29,7 @@ const margarita = {
   music: true,
   automation: true,
   ai: true,
-  learning: "2.500h+",
+  learning: "3.000h+",
   mindset: ["Creatividad", "Producto", "Tecnología"]
 };
 ```
