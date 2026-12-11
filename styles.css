@@ -393,7 +393,7 @@ main {
   font-family: var(--display);
   font-weight: 900;
   font-stretch: 88%;
-  font-size: clamp(2.5rem, 6.8vw, 5rem);
+  font-size: clamp(2.3rem, 6vw, 4.4rem);
   line-height: 0.94;
   letter-spacing: -0.022em;
   text-transform: uppercase;
@@ -925,7 +925,7 @@ main {
 @media (max-width: 640px) {
   .nav-links { display: none; }
   .stack-grid { grid-template-columns: 1fr; }
-  .hero-title { font-size: clamp(2.1rem, 10.5vw, 2.9rem); }
+  .hero-title { font-size: clamp(1.9rem, 9.5vw, 2.6rem); }
   .brand-name { font-size: 0.68rem; padding: 4px 9px; }
   .brand-mn { font-size: 1.5rem; }
 }
