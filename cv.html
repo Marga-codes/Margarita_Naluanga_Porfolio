@@ -128,6 +128,9 @@
     .xp h3 { font-size: 12.5px; font-weight: 600; }
     .xp .org { font-size: 11px; color: var(--blue); }
     .xp .dates { font-family: "Fragment Mono", monospace; font-size: 9px; color: #6b665e; margin-top: 1px; }
+    .old { list-style: none; margin-top: 3px; }
+    .old li { font-size: 10.5px; line-height: 1.5; color: #4a463f; }
+    .old .y { font-family: "Fragment Mono", monospace; font-size: 9px; color: #6b665e; display: inline-block; width: 62px; }
     .xp p { font-size: 10.5px; line-height: 1.45; margin-top: 2px; color: #4a463f; }
 
     /* Stack */
@@ -252,10 +255,13 @@
           </article>
 
           <article class="xp">
-            <h3 data-i18n="xp3.h">Agente de pasaje y atención al cliente</h3>
-            <p class="org">Groundforce · Ryanair (Azul Handling) · Newco · Kiko</p>
-            <p class="dates" data-i18n="xp3.d">2008–2012 · mayo–agosto 2024 · abril–octubre 2025</p>
-            <p data-i18n="xp3.p">Atención al pasajero e incidencias de equipaje en aeropuerto, bajo presión; antes, atención al cliente en tienda (Kiko).</p>
+            <h3 data-i18n="xp3.h">Experiencia anterior · Atención al cliente</h3>
+            <ul class="old">
+              <li><span class="y">2025</span> <span data-i18n="old1">Agente de pasaje · Groundforce · abr–oct</span></li>
+              <li><span class="y">2024</span> <span data-i18n="old2">Agente de pasaje · Ryanair (Azul Handling) · may–ago</span></li>
+              <li><span class="y">2010–2012</span> <span data-i18n="old3">Agente de pasaje · Newco y Groundforce</span></li>
+              <li><span class="y">2008–2009</span> <span data-i18n="old4">Dependienta · Kiko</span></li>
+            </ul>
           </article>
         </section>
       </div>
@@ -342,9 +348,11 @@
         'xp2.org': 'Personal and collaborative projects',
         'xp2.d': 'January 2023 · Present',
         'xp2.p': 'Development of web applications, automations and digital platforms using modern technologies from the JavaScript and PHP ecosystems.',
-        'xp3.h': 'Passenger Service Agent',
-        'xp3.d': '2008–2012 · May–August 2024 · April–October 2025',
-        'xp3.p': 'Passenger service and baggage incidents in a high-pressure airport setting; earlier, retail customer service (Kiko).',
+        'xp3.h': 'Earlier experience · Customer service',
+        'old1': 'Passenger service agent · Groundforce · Apr–Oct',
+        'old2': 'Passenger service agent · Ryanair (Azul Handling) · May–Aug',
+        'old3': 'Passenger service agent · Newco and Groundforce',
+        'old4': 'Sales assistant · Kiko',
         'tag.stack': '// 02 · STACK',
         'st.auto': 'Automation & AI',
         'tag.edu': '// 04 · EDUCATION',
